@@ -1,0 +1,8 @@
+nb_drones: 3
+start_hub: base 0 0
+hub: corridor 1 0 [zone=priority max_drones=2 color=green]
+hub: roof 2 0 [zone=restricted color=red]
+end_hub: goal 3 0
+connection: base-corridor [max_link_capacity=2]
+connection: corridor-roof
+connection: roof-goal
